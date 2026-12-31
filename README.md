@@ -12,6 +12,28 @@ I'm looking for Software Engineering Internships and Graduate Software Developer
 
 ---
 
+## 💼 Internship Experience
+
+### Android Application Development Intern — UPTOSKILLS
+
+**Duration:** 3 Months
+
+**Status:** Ongoing · To be completed on 05-Jan-2027
+
+**Key Project: PharmaOS — B2B Pharmaceutical Trading & Supply Management Platform**
+
+- Served as the Junior Team Lead and backend-responsible candidate during the internship.
+- Independently led and implemented the project to meet the approaching delivery deadline, taking responsibility for the overall application development.
+- Designed and developed the Java 21 Spring Boot backend, REST APIs, PostgreSQL database schema, and database-level business logic.
+- Implemented core pharmaceutical procurement workflows, including FEFO-based inventory reservation, multi-seller checkout, order fulfilment, and returns management.
+- Worked with AI-assisted Android application development to integrate the application with the backend.
+
+**Project repository:** [PharmaOS](https://github.com/jayadithyapraneeth/PharmaOS)
+
+
+
+---
+
 ## 🛠️ Technical Skills
 
 **Programming:** Java, SQL, Python, C
@@ -49,6 +71,10 @@ The project strengthened my understanding of the trade-offs between request acce
 ### 2. PharmaOS — Pharmaceutical Supply Chain & Procurement Platform
 **Java 21 · Spring Boot · PostgreSQL · Spring Data JPA · REST APIs · Android · Railway**
 
+**Project context:** UPTOSKILLS Android Application Development Internship
+
+**Development:** Independently developed
+
 A pharmaceutical trading platform designed around the actual relationships between manufacturers, pharmaceutical brands and stockists.
 
 Rather than following a conventional marketplace model, I designed the application's central workflows and engineered the backend for a pharmaceutical supply-chain platform connecting raw-material manufacturers, medicine brands, and pharmaceutical stockists.
@@ -63,7 +89,7 @@ Rather than following a conventional marketplace model, I designed the applicati
 
 **My primary ownership:** Product-domain workflow design, Java backend, PostgreSQL database architecture, and technical direction of the AI-assisted Android application.
 
-**Repositories:** [Full project monorepo](https://github.com/jayadithyapraneeth/PharmaOS) · [Backend source](https://github.com/jayadithyapraneeth/PharmaOS_Backend)
+**Repositories:** [Full project monorepo](https://github.com/jayadithyapraneeth/PharmaOS) · [Backend source](https://github.com/jayadithyapraneeth/PharmaOS_Backend) · [Frontend source](https://github.com/jayadithyapraneeth/PharmaOS_Andriod_Application_Frontend)
 
 **Live backend:** [PharmaOS API](https://pharmaosbackend-production.up.railway.app/)
 
