@@ -152,6 +152,25 @@ Repository: [TSRBank — GitHub](https://github.com/jayadithyapraneeth/TSR_Bank)
 
 ---
 
+## 🔬 Research & Technical Writing
+
+### An Adaptive Socket-Based Client–Server Architecture for Coordinated Full-Duplex Communication
+
+**Research area:** Java Networking · TCP Sockets · Multithreading · Adaptive Communication
+
+Independently investigated and documented an adaptive client–server communication architecture that organises socket connections and server-side threads to support coordinated, uninterrupted Text and Multimedia communication. The research focuses on how distinct communication paths and adaptive thread handling can manage messaging, file transfers, and overlapping bidirectional operations.
+
+**Research focus:**
+- Role-based organisation of socket connections for authentication, text signalling, and multimedia/file transfer, accounting for their distinct lifecycles.
+- Adaptive server-side thread creation and assignment according to the current file-transfer state.
+- A manual handshake mechanism for coordinating communication and thread-handling operations.
+- Maintaining uninterrupted signalling and data-transfer workflows during overlapping upload and download operations.
+- System-state modelling and experimental evaluation of individual file transfers under different hotspot network conditions.
+
+**Manuscript status:** Unpublished research manuscript. Reviewed and appreciated by the project mentor. The manuscript is being retained for potential further academic development and journal submission.
+
+---
+
 ## 🎓 Education
 
 **B.Tech — Computer Science and Engineering**
@@ -168,7 +187,8 @@ CGPA: 8.01 / 10
 
 - **NPTEL — Object-Oriented Software Development Using UML, Java and Patterns:** Elite, 72%.
 - **TCS iON NQT — IT:** 2081.70 / 3000; Advanced Programming score: 73.81%.
-- **First Prize:** Adaptive Full-Duplex Socket Middleware, University Technical Event.
+- **1st Place — Project Expo, ORNATE'25:** Adaptive Full-Duplex Socket Middleware Project,
+    Rajiv Gandhi University of Knowledge and Technologies, Ongole Campus, Academic Year 2024–25.
 
 ---
 
